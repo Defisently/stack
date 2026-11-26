@@ -9,7 +9,7 @@
         }                                           \
     } while(0)
 
-ERROR_CODES input(int *command);
+ERROR_CODES input(int *command, char *line, struct stack *self);
 int input_clear(void);
 
 
